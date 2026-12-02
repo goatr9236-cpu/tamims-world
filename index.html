@@ -22,10 +22,11 @@ body {
 
 header {
   background: #100b19;
-  padding: 18px 8%;
+  padding: 18px 5%;
   display: flex;
   justify-content: space-between;
   align-items: center;
+  flex-wrap: wrap;
   position: sticky;
   top: 0;
   z-index: 100;
@@ -38,11 +39,17 @@ header {
   font-weight: bold;
 }
 
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
 nav a {
   color: white;
   text-decoration: none;
-  margin: 8px;
-  font-size: 14px;
+  margin: 7px;
+  font-size: 13px;
 }
 
 nav a:hover {
@@ -50,7 +57,7 @@ nav a:hover {
 }
 
 section {
-  padding: 75px 9%;
+  padding: 70px 8%;
 }
 
 h2 {
@@ -81,12 +88,12 @@ h2 {
 }
 
 .hero h1 {
-  font-size: 42px;
+  font-size: 40px;
   color: #c88aff;
 }
 
 .hero p {
-  margin: 15px;
+  margin: 12px;
   color: #ddd;
 }
 
@@ -116,6 +123,7 @@ h2 {
 .card p {
   line-height: 1.8;
   color: #ddd;
+  margin: 5px 0;
 }
 
 .grid {
@@ -130,11 +138,11 @@ h2 {
   object-fit: cover;
   border-radius: 12px;
   border: 2px solid #7130a8;
+  transition: 0.3s;
 }
 
 .photo:hover {
   transform: scale(1.02);
-  transition: 0.3s;
   box-shadow: 0 0 20px #922cff;
 }
 
@@ -144,6 +152,7 @@ footer {
   padding: 25px;
   color: #bd72ff;
   border-top: 1px solid #7130a8;
+  line-height: 2;
 }
 
 .social a {
@@ -158,23 +167,16 @@ footer {
     gap: 12px;
   }
 
-  nav {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-  }
-
-  nav a {
-    font-size: 12px;
-    margin: 5px;
-  }
-
   .hero h1 {
-    font-size: 32px;
+    font-size: 30px;
   }
 
   section {
     padding: 55px 6%;
+  }
+
+  .photo {
+    height: 240px;
   }
 }
 </style>
@@ -184,6 +186,7 @@ footer {
 
 <header>
   <div class="logo">TAMIM'S WORLD 💜</div>
+
   <nav>
     <a href="#home">Home</a>
     <a href="#about">About</a>
@@ -191,6 +194,7 @@ footer {
     <a href="#hometown">Hometown</a>
     <a href="#family">Family</a>
     <a href="#friends">Friends</a>
+    <a href="#hobbies">Hobbies</a>
     <a href="#gallery">Gallery</a>
     <a href="#contact">Contact</a>
   </nav>
@@ -204,7 +208,9 @@ footer {
   alt="Tamim Profile Photo">
 
   <h1>IFTEKHAR AHMED TAMIM</h1>
+
   <p>Welcome to My Personal World ✨</p>
+
   <p>Dream Big | Stay Positive | Keep Moving</p>
 
   <a href="#about" class="btn">Explore My World</a>
@@ -217,9 +223,9 @@ footer {
   <div class="card">
     <p>
       Hello! I am <b>Iftekhar Ahmed Tamim</b>.
-      This is my personal website, where I share
-      my memories, interests, education and
-      special moments of my life.
+      Welcome to my personal website.
+      Here I share my memories, interests,
+      education and special moments of my life.
       <br><br>
       I love photography, technology and football.
       I am a big fan of Cristiano Ronaldo.
@@ -304,6 +310,7 @@ footer {
   <h2>My Interests ⚡</h2>
 
   <div class="grid">
+
     <div class="card">
       <h3>⚽ Football</h3>
       <p>Football is one of my favourite sports.</p>
@@ -318,6 +325,7 @@ footer {
       <h3>💻 Technology</h3>
       <p>Learning about technology and the digital world.</p>
     </div>
+
   </div>
 </section>
 
@@ -327,25 +335,41 @@ footer {
 
   <div class="grid">
 
-    <img class="photo"
-    src="https://res.cloudinary.com/ogyreyen/image/upload/v1796191349/IMG_2119.jpg"
-    alt="Tamim">
+    <img class="photo" src="https://res.cloudinary.com/ogyreyen/image/upload/v1796191349/IMG_2119.jpg" alt="Tamim">
 
-    <img class="photo"
-    src="https://res.cloudinary.com/ogyreyen/image/upload/v1796191351/IMG_0918.jpg"
-    alt="Family">
+    <img class="photo" src="https://res.cloudinary.com/ogyreyen/image/upload/v1796191351/IMG_0918.jpg" alt="Family">
 
-    <img class="photo"
-    src="https://res.cloudinary.com/ogyreyen/image/upload/v1796191350/Lumii_20241230_115342086.jpg"
-    alt="Friends">
+    <img class="photo" src="https://res.cloudinary.com/ogyreyen/image/upload/v1796191350/Lumii_20241230_115342086.jpg" alt="Friends">
 
-    <img class="photo"
-    src="https://res.cloudinary.com/ogyreyen/image/upload/v1796191352/1675941519845.jpg"
-    alt="Friends">
+    <img class="photo" src="https://res.cloudinary.com/ogyreyen/image/upload/v1796191352/1675941519845.jpg" alt="Friends">
 
-    <img class="photo"
-    src="https://res.cloudinary.com/ogyreyen/image/upload/v1796191361/IMG_1140.jpg"
-    alt="Friends">
+    <img class="photo" src="https://res.cloudinary.com/ogyreyen/image/upload/v1796191361/IMG_1140.jpg" alt="Friends">
+
+    <img class="photo" src="https://res.cloudinary.com/ogyreyen/image/upload/v1796193073/IMG_4815.jpg" alt="Gallery Photo">
+
+    <img class="photo" src="https://res.cloudinary.com/ogyreyen/image/upload/v1796193073/IMG_8665.jpg" alt="Gallery Photo">
+
+    <img class="photo" src="https://res.cloudinary.com/ogyreyen/image/upload/v1796193066/IMG_4478.jpg" alt="Gallery Photo">
+
+    <img class="photo" src="https://res.cloudinary.com/ogyreyen/image/upload/v1796193065/b74e1904-665d-4ea0-b53b-54308d79de88.jpg" alt="Gallery Photo">
+
+    <img class="photo" src="https://res.cloudinary.com/ogyreyen/image/upload/v1796193065/IMG_9222.jpg" alt="Gallery Photo">
+
+    <img class="photo" src="https://res.cloudinary.com/ogyreyen/image/upload/v1796193064/IMG_8891.jpg" alt="Gallery Photo">
+
+    <img class="photo" src="https://res.cloudinary.com/ogyreyen/image/upload/v1796193064/IMG_6248.jpg" alt="Gallery Photo">
+
+    <img class="photo" src="https://res.cloudinary.com/ogyreyen/image/upload/v1796193063/IMG_5828.jpg" alt="Gallery Photo">
+
+    <img class="photo" src="https://res.cloudinary.com/ogyreyen/image/upload/v1796193063/IMG_5866.jpg" alt="Gallery Photo">
+
+    <img class="photo" src="https://res.cloudinary.com/ogyreyen/image/upload/v1796193062/IMG_3964.jpg" alt="Gallery Photo">
+
+    <img class="photo" src="https://res.cloudinary.com/ogyreyen/image/upload/v1796193062/IMG_1179.jpg" alt="Gallery Photo">
+
+    <img class="photo" src="https://res.cloudinary.com/ogyreyen/image/upload/v1796193062/IMG_1032.jpg" alt="Gallery Photo">
+
+    <img class="photo" src="https://res.cloudinary.com/ogyreyen/image/upload/v1796193061/IMG_7315.jpg" alt="Gallery Photo">
 
   </div>
 </section>
@@ -355,14 +379,17 @@ footer {
   <h2>Contact Me 📩</h2>
 
   <div class="card" style="text-align:center">
+
     <p>Connect with me on social media.</p>
 
     <div class="social">
+
       <a href="https://www.instagram.com/tp._tam1m/"
       target="_blank">Instagram</a>
 
       <a href="https://www.facebook.com/share/1ABxsBDauv/?mibextid=wwXIfr"
       target="_blank">Facebook</a>
+
     </div>
   </div>
 </section>
